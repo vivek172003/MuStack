@@ -1,0 +1,44 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Home Component > has the correct component structure 1`] = `
+<div>
+  <div
+    class="m-5 h-screen"
+  >
+    <div
+      data-testid="mock-hero"
+    >
+      Hero Component
+    </div>
+  </div>
+  <div
+    class="m-2 mb-15  pt-24 "
+    id="opted-course-card"
+  >
+    <h2
+      class="flex items-center justify-center text-indigo-500 font-bold text-4xl md:text-5xl m-4"
+    >
+      OPTED COURSES
+    </h2>
+    <div
+      data-testid="mock-opted-course-card"
+    >
+      Opted Course Card Component
+    </div>
+  </div>
+  <div
+    class="m-2 mb-15 "
+  >
+    <h2
+      class="flex items-center justify-center text-indigo-500 font-bold text-4xl md:text-5xl -mb-14"
+    >
+      TOP RATED COURSES
+    </h2>
+    <div
+      data-testid="mock-top-rated-courses"
+    >
+      Top Rated Courses Component
+    </div>
+  </div>
+</div>
+`;

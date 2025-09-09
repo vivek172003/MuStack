@@ -1,0 +1,6 @@
+projectKey=backenf-f5
+serverUrl=http://localhost:9000
+serverVersion=25.4.0.105899
+dashboardUrl=http://localhost:9000/dashboard?id=backenf-f5
+ceTaskId=edb21747-ee64-4bbc-8b16-d36822f0ed60
+ceTaskUrl=http://localhost:9000/api/ce/task?id=edb21747-ee64-4bbc-8b16-d36822f0ed60

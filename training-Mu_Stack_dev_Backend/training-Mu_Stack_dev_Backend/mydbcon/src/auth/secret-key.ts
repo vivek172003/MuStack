@@ -1,0 +1,1 @@
+export const JWT_SECRET='h2G7$!wQz9pX&dM4@fYkL1#Nv8RbTcVJ'

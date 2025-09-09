@@ -1,0 +1,10 @@
+### Upload an Excel file using REST Client
+POST http://localhost:3000/courses/upload
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="file"; filename="sample_courses.xlsx"
+Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+
+< ./sample_courses.xlsx
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
